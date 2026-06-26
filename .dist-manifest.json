@@ -1,0 +1,14 @@
+{
+  "updated_at": "2026-06-21T00:05:24Z",
+  "sources": {
+    "dtctl": {
+      "repo": "git@github.com:dynatrace-oss/dtctl.git",
+      "commit": "f6d87901e98bfa02441d52c6509895cf73dc7b19"
+    },
+    "dynatrace-for-ai": {
+      "repo": "git@github.com:Dynatrace/dynatrace-for-ai.git",
+      "commit": "9b399facb85c5c1bb809b854255d98e1d9c43502"
+    }
+  },
+  "skills_included": ["dt-dql-essentials","dt-obs-logs","dt-obs-services","dt-obs-kubernetes","dt-obs-hosts","dt-obs-problems","dt-obs-tracing","dt-alerting","dt-app-dashboards","dt-app-notebooks","dt-obs-frontends","dt-obs-predictive-analytics","dt-obs-aws","dt-obs-azure","dt-obs-gcp","dt-js-runtime","dt-migration"]
+}
